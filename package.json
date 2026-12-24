@@ -10,7 +10,7 @@
     "format": "prettier --check \"src/**/*.{js,json,css,vue}\" --write"
   },
   "dependencies": {
-    "axios": "^0.21.1",
+    "axios": "^0.36.0",
     "core-js": "^2.6.5",
     "element-ui": "^2.13.2",
     "vue": "^2.6.10",
